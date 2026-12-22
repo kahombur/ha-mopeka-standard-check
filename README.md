@@ -12,6 +12,9 @@ using Home Assistant's existing Bluetooth stack (a local Bluetooth adapter or
 an [ESPHome Bluetooth proxy](https://esphome.io/components/bluetooth_proxy.html))
 — **no extra hardware or ESP32 required.**
 
+This integration also works with the [BMPRO SmartSense](https://teambmpro.com/products/gas-bottle-level-monitor-smartsense/)
+gas bottle level monitor sold in Australia.
+
 The decoding is a Python port of ESPHome's excellent
 [`mopeka_std_check`](https://esphome.io/components/sensor/mopeka_std_check/)
 component.
@@ -35,6 +38,7 @@ later via the device's **Configure** button:
 
 - 20 / 30 / 40 lb vertical (US)
 - 6 / 11 / 14 kg (Europe)
+- 4 / 9 kg (Australia) - actually filled to 3.7 kg and 8.5 kg
 - Custom
 
 ## Install
@@ -77,4 +81,4 @@ built-in `mopeka` integration.
 Licensed under **GPL-3.0** (compatible with the ESPHome-derived algorithm). See
 [`LICENSE`](LICENSE).
 
-Not affiliated with or endorsed by Mopeka Products LLC.
+Not affiliated with or endorsed by Mopeka Products LLC or BMPRO Pty Ltd.

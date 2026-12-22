@@ -13,6 +13,8 @@ TANK_TYPES: dict[str, tuple[float, float]] = {
     "europe_6kg": (38, 336),
     "europe_11kg": (38, 366),
     "europe_14kg": (38, 467),
+    "au_4kg": (38, 158),
+    "au_9kg": (38, 266),
     "custom": (0, 100),
 }
 
@@ -24,6 +26,8 @@ TANK_TYPE_LABELS: dict[str, str] = {
     "europe_6kg": "6 kg (Europe)",
     "europe_11kg": "11 kg (Europe)",
     "europe_14kg": "14 kg (Europe)",
+    "au_4kg": "4 kg (Australia, filled to 3.7 kg)",
+    "au_9kg": "9 kg (Australia, filled to 8.5 kg)",
     "custom": "Custom (0-100 mm)",
 }
 
